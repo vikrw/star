@@ -1,11 +1,11 @@
 import { Component, inject } from '@angular/core';
-import { CommonModule } from '@angular/common';
+
 import { NotificationService } from '../../services/notification.service';
 import { Notify } from '../../modals/notification.modal';
 
 @Component({
   selector: 'app-notification',
-  imports: [CommonModule],
+  imports: [],
   templateUrl: './notification.html',
   styleUrl: './notification.scss'
 })

@@ -1,0 +1,256 @@
+{
+  "apps/ecom": {
+    "root": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "$schema": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "prefix": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "generators": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "generators.@schematics/angular:component": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "generators.@schematics/angular:component.style": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.executor": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.defaultConfiguration": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.browser": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.tsConfig": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.inlineStyleLanguage": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.polyfills": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.assets": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.styles": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.outputMode": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.production": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.production.fileReplacements": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.production.budgets": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.production.outputHashing": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.development": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.development.optimization": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.development.extractLicenses": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.development.sourceMap": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.executor": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.defaultConfiguration": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.buildTarget": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.proxyConfig": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations.production": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations.production.buildTarget": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations.development": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations.development.buildTarget": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.extract-i18n": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.extract-i18n.executor": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.executor": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.tsConfig": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.inlineStyleLanguage": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.assets": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.styles": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.mock-server": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.mock-server.executor": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.mock-server.options": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.mock-server.options.command": [
+      "apps/ecom/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.extract-i18n.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.extract-i18n.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  }
+}

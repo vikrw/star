@@ -1,0 +1,470 @@
+{
+  "version": "6.0",
+  "nxVersion": "22.1.1",
+  "pathMappings": {},
+  "nxJsonPlugins": [],
+  "fileMap": {
+    "nonProjectFiles": [
+      {
+        "file": ".editorconfig",
+        "hash": "8037249353422744134"
+      },
+      {
+        "file": ".gitignore",
+        "hash": "10175894702052279752"
+      },
+      {
+        "file": ".postcssrc.json",
+        "hash": "17460548602263189673"
+      },
+      {
+        "file": ".vscode/extensions.json",
+        "hash": "11934160580685414355"
+      },
+      {
+        "file": ".vscode/launch.json",
+        "hash": "17406702432687230417"
+      },
+      {
+        "file": ".vscode/tasks.json",
+        "hash": "10093397977228577162"
+      },
+      {
+        "file": "README.md",
+        "hash": "11372547441350883362"
+      },
+      {
+        "file": "db.json",
+        "hash": "12981570431939742596"
+      },
+      {
+        "file": "nx.json",
+        "hash": "11905926899714417419"
+      },
+      {
+        "file": "package-lock.json",
+        "hash": "7418569584222667990"
+      },
+      {
+        "file": "package.json",
+        "hash": "10619139878571151547"
+      },
+      {
+        "file": "proxy.conf.json",
+        "hash": "8219470196158052588"
+      },
+      {
+        "file": "scripts/generate_inventory.js",
+        "hash": "12005511675566273944"
+      },
+      {
+        "file": "tsconfig.json",
+        "hash": "9245537277210574230"
+      }
+    ],
+    "projectFileMap": {
+      "ecom": [
+        {
+          "file": "apps/ecom/project.json",
+          "hash": "4415171492834557502"
+        },
+        {
+          "file": "apps/ecom/public/book.jpg",
+          "hash": "2560060394912730903"
+        },
+        {
+          "file": "apps/ecom/public/bottle.jpg",
+          "hash": "9371696760888910956"
+        },
+        {
+          "file": "apps/ecom/public/cup.jpg",
+          "hash": "12639019477405158540"
+        },
+        {
+          "file": "apps/ecom/public/favicon.ico",
+          "hash": "3988961587069885523"
+        },
+        {
+          "file": "apps/ecom/public/mobile.jpg",
+          "hash": "12890280097564627810"
+        },
+        {
+          "file": "apps/ecom/public/toy.jpg",
+          "hash": "4284603759520932155"
+        },
+        {
+          "file": "apps/ecom/src/app/app.config.ts",
+          "hash": "137800770133091717",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/router",
+            "npm:@angular/common"
+          ]
+        },
+        {
+          "file": "apps/ecom/src/app/app.html",
+          "hash": "4040066655882119965"
+        },
+        {
+          "file": "apps/ecom/src/app/app.routes.ts",
+          "hash": "9967463516965720081",
+          "deps": [
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "apps/ecom/src/app/app.scss",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "apps/ecom/src/app/app.spec.ts",
+          "hash": "16890741172530357795",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "apps/ecom/src/app/app.ts",
+          "hash": "7676409544231618589",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/forms",
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "apps/ecom/src/app/cart/cart.html",
+          "hash": "17189827945208450585"
+        },
+        {
+          "file": "apps/ecom/src/app/cart/cart.scss",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "apps/ecom/src/app/cart/cart.spec.ts",
+          "hash": "4234931583944559659",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "apps/ecom/src/app/cart/cart.ts",
+          "hash": "18084078443316921975",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "apps/ecom/src/app/checkout/checkout.html",
+          "hash": "2281771137726725248"
+        },
+        {
+          "file": "apps/ecom/src/app/checkout/checkout.scss",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "apps/ecom/src/app/checkout/checkout.spec.ts",
+          "hash": "978583077390244603",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "apps/ecom/src/app/checkout/checkout.ts",
+          "hash": "2108354738458838322",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "apps/ecom/src/app/components/notification/notification.html",
+          "hash": "15157651917819434190"
+        },
+        {
+          "file": "apps/ecom/src/app/components/notification/notification.scss",
+          "hash": "12281878553721354215"
+        },
+        {
+          "file": "apps/ecom/src/app/components/notification/notification.spec.ts",
+          "hash": "12090157293780494861",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "apps/ecom/src/app/components/notification/notification.ts",
+          "hash": "10002533938946414708",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "apps/ecom/src/app/components/toggle-switch/toggle-switch.html",
+          "hash": "1866233388647063646"
+        },
+        {
+          "file": "apps/ecom/src/app/components/toggle-switch/toggle-switch.scss",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "apps/ecom/src/app/components/toggle-switch/toggle-switch.spec.ts",
+          "hash": "3602828433419992472",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "apps/ecom/src/app/components/toggle-switch/toggle-switch.ts",
+          "hash": "7263376520165151673"
+        },
+        {
+          "file": "apps/ecom/src/app/config.prod.ts",
+          "hash": "7716140863347578259"
+        },
+        {
+          "file": "apps/ecom/src/app/config.ts",
+          "hash": "7339827179899097001"
+        },
+        {
+          "file": "apps/ecom/src/app/core/global-error-interceptor.spec.ts",
+          "hash": "10852026601711605009",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common"
+          ]
+        },
+        {
+          "file": "apps/ecom/src/app/core/global-error-interceptor.ts",
+          "hash": "9134865886998160198",
+          "deps": [
+            "npm:@angular/common",
+            "npm:@angular/core",
+            "npm:rxjs"
+          ]
+        },
+        {
+          "file": "apps/ecom/src/app/header/header.html",
+          "hash": "10511333694876920893"
+        },
+        {
+          "file": "apps/ecom/src/app/header/header.scss",
+          "hash": "12393286353336873624"
+        },
+        {
+          "file": "apps/ecom/src/app/header/header.spec.ts",
+          "hash": "17710536031937887017",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "apps/ecom/src/app/header/header.ts",
+          "hash": "1162573803387325728",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "apps/ecom/src/app/home/home.html",
+          "hash": "16619066491338721079"
+        },
+        {
+          "file": "apps/ecom/src/app/home/home.scss",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "apps/ecom/src/app/home/home.spec.ts",
+          "hash": "14279603912126432284",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "apps/ecom/src/app/home/home.ts",
+          "hash": "4432263001499470820",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "apps/ecom/src/app/inventory/inventory.html",
+          "hash": "7987635249318760267"
+        },
+        {
+          "file": "apps/ecom/src/app/inventory/inventory.scss",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "apps/ecom/src/app/inventory/inventory.spec.ts",
+          "hash": "3064974189707655099",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "apps/ecom/src/app/inventory/inventory.ts",
+          "hash": "9918234168037054034",
+          "deps": [
+            "npm:@angular/core",
+            "npm:ag-grid-angular",
+            "npm:ag-grid-community"
+          ]
+        },
+        {
+          "file": "apps/ecom/src/app/modals/cart-item.modal.ts",
+          "hash": "7813607459514580451"
+        },
+        {
+          "file": "apps/ecom/src/app/modals/inventory-response.modal.ts",
+          "hash": "1810774654243911495"
+        },
+        {
+          "file": "apps/ecom/src/app/modals/inventory.modal.ts",
+          "hash": "8265528723237430305"
+        },
+        {
+          "file": "apps/ecom/src/app/modals/notification.modal.ts",
+          "hash": "9905086880312375493"
+        },
+        {
+          "file": "apps/ecom/src/app/modals/product.modal.ts",
+          "hash": "5858156098800154176"
+        },
+        {
+          "file": "apps/ecom/src/app/products/products.html",
+          "hash": "12005626039624488458"
+        },
+        {
+          "file": "apps/ecom/src/app/products/products.scss",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "apps/ecom/src/app/products/products.spec.ts",
+          "hash": "938688153304653187",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "apps/ecom/src/app/products/products.ts",
+          "hash": "12714047158513706957",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common"
+          ]
+        },
+        {
+          "file": "apps/ecom/src/app/services/cart-service.spec.ts",
+          "hash": "17181377507741274783",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "apps/ecom/src/app/services/cart-service.ts",
+          "hash": "13618638056504058675",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common"
+          ]
+        },
+        {
+          "file": "apps/ecom/src/app/services/notification.service.spec.ts",
+          "hash": "3342117469907900093",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "apps/ecom/src/app/services/notification.service.ts",
+          "hash": "12800716084270576738",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "apps/ecom/src/app/services/products.service.ts",
+          "hash": "577401366342227538",
+          "deps": [
+            "npm:@angular/common",
+            "npm:@angular/core",
+            "npm:rxjs"
+          ]
+        },
+        {
+          "file": "apps/ecom/src/app/services/products.spec.ts",
+          "hash": "14027732420863927744",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "apps/ecom/src/app/services/search.service.ts",
+          "hash": "10665663650070376949",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "apps/ecom/src/app/star-rating/star-rating.html",
+          "hash": "6722472038721482718"
+        },
+        {
+          "file": "apps/ecom/src/app/star-rating/star-rating.scss",
+          "hash": "636032153817207409"
+        },
+        {
+          "file": "apps/ecom/src/app/star-rating/star-rating.spec.ts",
+          "hash": "11968749601914382556",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "apps/ecom/src/app/star-rating/star-rating.ts",
+          "hash": "13730136636141271245",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "apps/ecom/src/app/tooltip.spec.ts",
+          "hash": "10847720666753904573"
+        },
+        {
+          "file": "apps/ecom/src/app/tooltip.ts",
+          "hash": "3947265462734518100",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "apps/ecom/src/index.html",
+          "hash": "11512425881340256762"
+        },
+        {
+          "file": "apps/ecom/src/main.ts",
+          "hash": "8676512346627673527",
+          "deps": [
+            "npm:@angular/platform-browser",
+            "npm:ag-grid-community"
+          ]
+        },
+        {
+          "file": "apps/ecom/src/styles.scss",
+          "hash": "9282084862296597858"
+        },
+        {
+          "file": "apps/ecom/tsconfig.app.json",
+          "hash": "1102992334856247009"
+        },
+        {
+          "file": "apps/ecom/tsconfig.spec.json",
+          "hash": "15570877255128531871"
+        }
+      ]
+    }
+  },
+  "externalNodesHash": "7753633824597011400"
+}

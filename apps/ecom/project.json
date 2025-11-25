@@ -1,0 +1,103 @@
+{
+  "name": "ecom",
+  "$schema": "node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "generators": {
+    "@schematics/angular:component": {
+      "style": "scss"
+    }
+  },
+  "sourceRoot": "apps/ecom/src",
+  "prefix": "app",
+  "targets": {
+    "build": {
+      "executor": "@angular/build:application",
+      "options": {
+        "browser": "apps/ecom/src/main.ts",
+        "tsConfig": "apps/ecom/tsconfig.app.json",
+        "inlineStyleLanguage": "scss",
+        "polyfills": [],
+        "assets": [
+          {
+            "glob": "**/*",
+            "input": "apps/ecom/public"
+          }
+        ],
+        "styles": [
+          "apps/ecom/src/styles.scss"
+        ],
+        "outputMode": "static"
+      },
+      "configurations": {
+        "production": {
+          "fileReplacements": [
+            {
+              "replace": "apps/ecom/src/app/config.ts",
+              "with": "apps/ecom/src/app/config.prod.ts"
+            }
+          ],
+          "budgets": [
+            {
+              "type": "initial",
+              "maximumWarning": "500kB",
+              "maximumError": "1MB"
+            },
+            {
+              "type": "anyComponentStyle",
+              "maximumWarning": "4kB",
+              "maximumError": "8kB"
+            }
+          ],
+          "outputHashing": "all"
+        },
+        "development": {
+          "optimization": false,
+          "extractLicenses": false,
+          "sourceMap": true
+        }
+      },
+      "defaultConfiguration": "production"
+    },
+    "serve": {
+      "executor": "@angular/build:dev-server",
+      "options": {
+        "buildTarget": "ecom:build",
+        "proxyConfig": "proxy.conf.json"
+      },
+      "configurations": {
+        "production": {
+          "buildTarget": "ecom:build:production"
+        },
+        "development": {
+          "buildTarget": "ecom:build:development"
+        }
+      },
+      "defaultConfiguration": "development"
+    },
+    "extract-i18n": {
+      "executor": "@angular/build:extract-i18n"
+    },
+    "test": {
+      "executor": "@angular/build:karma",
+      "options": {
+        "tsConfig": "apps/ecom/tsconfig.spec.json",
+        "inlineStyleLanguage": "scss",
+        "assets": [
+          {
+            "glob": "**/*",
+            "input": "apps/ecom/public"
+          }
+        ],
+        "styles": [
+          "apps/ecom/src/styles.scss"
+        ]
+      }
+    },
+    "mock-server": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "json-server --watch db.json --port 3000"
+      }
+    }
+  }
+}
