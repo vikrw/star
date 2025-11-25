@@ -1,0 +1,15 @@
+<div role="radiogroup" aria-label="Star rating" class="star-rating">
+    @for(star of starsArr; track i; let i = $index) {
+        <span
+         role="radio"
+         tabindex="0"
+         [attr.aria-checked]="rating() === i + 1"
+         (click)="!readonly && setRating(i + 1)"
+         (keydown.enter)="setRating(i + 1)"
+         (mouseenter)="setHover(i + 1)"
+         (mouseleave)="setHover(null)"
+         [class.filled]="i < (hovered() ?? rating())">
+            ★
+        </span>
+    }
+</div>

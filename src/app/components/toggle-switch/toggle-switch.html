@@ -1,0 +1,4 @@
+<div role="switch" tabindex="0" (click)="toggle()" (keydown.enter)="toggle()" (blur)="onTouched()"
+ [class.switch]="true" [class.on]="value" [attr.aria-checked]="value" [attr.aria-disabled]="isDisabled">
+    {{ value ? 'ON' : 'OFF' }}
+</div>

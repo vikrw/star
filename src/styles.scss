@@ -1,1 +1,46 @@
 /* You can add global styles to this file, and also import other style files */
+@use "tailwindcss";
+@import 'ag-grid-community/styles/ag-grid.css';
+@import 'ag-grid-community/styles/ag-theme-alpine.css';
+/* Or your preferred theme */
+
+.tooltip {
+  position: relative;
+  left: 10px;
+  z-index: 10000;
+  padding: 2px 8px 3px 8px;
+  background-color: #333;
+  color: #fff;
+  border-radius: 4px;
+  text-align: center;
+  opacity: 0;
+  /* Initially hidden */
+  transition: opacity 0.3s ease-in-out;
+
+  &::before {
+    content: '';
+    ;
+    position: absolute;
+    left: -7px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 0;
+    height: 0;
+    border-top: 6px solid transparent;
+    border-bottom: 6px solid transparent;
+    border-right: 8px solid #333;
+  }
+}
+
+.tooltip.show {
+  opacity: 1;
+  /* Show tooltip */
+}
+
+.green {
+  background-color: green;
+}
+
+.red {
+  background-color: red;
+}
