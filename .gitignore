@@ -28,6 +28,10 @@ yarn-error.log
 !.vscode/extensions.json
 .history/*
 
+# Nx Cache
+.nx/cache
+.nx/workspace-data
+
 # Miscellaneous
 /.angular/cache
 .sass-cache/

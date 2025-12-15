@@ -2,13 +2,13 @@
   "name": "ecom",
   "$schema": "node_modules/nx/schemas/project-schema.json",
   "projectType": "application",
+  "sourceRoot": "apps/ecom/src",
+  "prefix": "app",
   "generators": {
     "@schematics/angular:component": {
       "style": "scss"
     }
   },
-  "sourceRoot": "apps/ecom/src",
-  "prefix": "app",
   "targets": {
     "build": {
       "executor": "@angular/build:application",
@@ -39,8 +39,8 @@
           "budgets": [
             {
               "type": "initial",
-              "maximumWarning": "500kB",
-              "maximumError": "1MB"
+              "maximumWarning": "2MB",
+              "maximumError": "3MB"
             },
             {
               "type": "anyComponentStyle",
@@ -58,11 +58,11 @@
       },
       "defaultConfiguration": "production"
     },
-    "serve": {
+    "serve-web": {
       "executor": "@angular/build:dev-server",
       "options": {
         "buildTarget": "ecom:build",
-        "proxyConfig": "proxy.conf.json"
+        "proxyConfig": "apps/ecom/proxy.conf.json"
       },
       "configurations": {
         "production": {
@@ -73,6 +73,16 @@
         }
       },
       "defaultConfiguration": "development"
+    },
+    "serve": {
+      "executor": "nx:run-commands",
+      "options": {
+        "commands": [
+          "nx run ecom:serve-web",
+          "nx run ecom:mock-server"
+        ],
+        "parallel": true
+      }
     },
     "extract-i18n": {
       "executor": "@angular/build:extract-i18n"

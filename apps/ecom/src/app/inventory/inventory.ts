@@ -5,6 +5,10 @@ import { ColDef } from 'ag-grid-community';
 
 import { Products } from '../services/products.service';
 import { Inventory as InventoryItem } from '../modals/inventory.modal';
+import { registerAgGridModules } from '../core/ag-grid.registry';
+
+// Register once when this file is loaded (Lazy Loaded Chunk)
+registerAgGridModules();
 
 @Component({
   selector: 'app-inventory',
@@ -46,7 +50,8 @@ export class Inventory implements OnInit {
 
   constructor(
     private productService: Products
-  ) { }
+  ) {
+  }
 
   ngOnInit() {
     this.loadInvetories();
