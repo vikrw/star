@@ -4,20 +4,16 @@
 <app-star-rating [stars]="4"></app-star-rating> -->
 <app-header [showSearch]="isProductsPage">
   @if(isProductsPage) {
-    <ng-container search-form>
-      <div class="flex items-center gap-2">
-        <label for="search" class="sr-only">Search Products</label>
-        <input #searchField 
-          type="search" 
-          id="search" 
-          autocomplete="off"
-          (input)="onSearchChange($event)"
-          [value]="searchService.searchTerm()"
-          placeholder="Search products..."
-          class="w-64 px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" />
-      </div>
-    </ng-container>
+  <ng-container search-form>
+    <div class="flex items-center gap-2">
+      <label for="search" class="sr-only">Search Products</label>
+      <input #searchField type="search" id="search" autocomplete="off" (input)="onSearchChange($event)"
+        [value]="searchService.searchTerm()" placeholder="Search products..."
+        class="w-64 px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" />
+    </div>
+  </ng-container>
   }
 </app-header>
 <router-outlet></router-outlet>
 <app-notification></app-notification>
+<app-cart></app-cart>

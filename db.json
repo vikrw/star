@@ -3,27 +3,32 @@
     {
       "id": "1",
       "name": "Mobile",
-      "price": 500
+      "price": 500,
+      "image": "mobile.jpg"
     },
     {
       "id": "2",
       "name": "Cup",
-      "price": 550
+      "price": 550,
+      "image": "cup.jpg"
     },
     {
       "id": "3",
       "name": "Toy",
-      "price": 600
+      "price": 600,
+      "image": "toy.jpg"
     },
     {
       "id": "4",
       "name": "Book",
-      "price": 800
+      "price": 800,
+      "image": "book.jpg"
     },
     {
       "id": "5",
       "name": "Bottle",
-      "price": 900
+      "price": 900,
+      "image": "bottle.jpg"
     }
   ],
   "inventory": [

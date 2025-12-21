@@ -8,16 +8,17 @@ import { CartItem } from '../modals/cart-item.modal';
 })
 export class CartService {
   private _items = signal<CartItem[]>(this.loadFromStorage());
-  
+  isCartOpen = signal(false);
+
   // Public readonly signals
   items = this._items.asReadonly();
-  
+
   // Computed signals for better performance
-  total = computed(() => 
+  total = computed(() =>
     this._items().reduce((sum, item) => sum + (item.price * item.qty), 0)
   );
-  
-  itemCount = computed(() => 
+
+  itemCount = computed(() =>
     this._items().reduce((sum, item) => sum + item.qty, 0)
   );
 
@@ -32,7 +33,7 @@ export class CartService {
     this._items.update(items => {
       const exists = items.find(i => i.id === product.id);
       if (exists) {
-        return items.map(i => 
+        return items.map(i =>
           i.id === product.id ? { ...i, qty: i.qty + 1 } : i
         );
       } else {
@@ -41,7 +42,7 @@ export class CartService {
     });
   }
 
-  remove(prodId: string | number) {
+  removeFromCart(prodId: string | number) {
     this._items.update(items => items.filter(i => i.id !== prodId));
   }
 
@@ -51,7 +52,11 @@ export class CartService {
 
   // Helper method for loading from storage
   private loadFromStorage(): CartItem[] {
-      const data = localStorage.getItem('cart');
-      return data ? JSON.parse(data) : [];
+    const data = localStorage.getItem('cart');
+    return data ? JSON.parse(data) : [];
+  }
+
+  toggleCart() {
+    this.isCartOpen.update(value => !value);
   }
 }
