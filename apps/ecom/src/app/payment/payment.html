@@ -1,0 +1,63 @@
+<div class="bg-gray-50 min-h-screen py-12">
+    <div class="mx-auto max-w-lg px-4 pt-16 pb-24 lg:pb-16">
+        <div class="text-center">
+            <h1 class="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">Payment</h1>
+            <p class="mt-2 text-lg text-gray-500">Complete your order by providing payment details.</p>
+        </div>
+
+        <div class="mt-12">
+            <div class="bg-white px-6 py-8 shadow sm:rounded-lg sm:px-10">
+                <form [formGroup]="paymentForm" (ngSubmit)="processPayment()" class="space-y-6">
+
+                    <!-- Order Total Display -->
+                    <div class="flex items-center justify-between border-b border-gray-200 pb-6">
+                        <span class="text-base font-medium text-gray-900">Total to Pay</span>
+                        <span class="text-2xl font-bold text-gray-900">{{ cartService.total() | currency }}</span>
+                    </div>
+
+                    <!-- Card Details -->
+                    <div>
+                        <label for="card-number" class="block text-sm font-medium text-gray-700">Card number</label>
+                        <div class="mt-1">
+                            <input type="text" id="card-number" formControlName="cardNumber"
+                                class="block w-full rounded-md border-gray-300 px-3 py-2 placeholder-gray-400 shadow-sm focus:border-indigo-500 focus:outline-none focus:ring-indigo-500 sm:text-sm border"
+                                placeholder="0000 0000 0000 0000">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <label for="expiry" class="block text-sm font-medium text-gray-700">Expiration date
+                                (MM/YY)</label>
+                            <div class="mt-1">
+                                <input type="text" id="expiry" formControlName="expiry"
+                                    class="block w-full rounded-md border-gray-300 px-3 py-2 placeholder-gray-400 shadow-sm focus:border-indigo-500 focus:outline-none focus:ring-indigo-500 sm:text-sm border"
+                                    placeholder="MM/YY">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="cvc" class="block text-sm font-medium text-gray-700">CVC</label>
+                            <div class="mt-1">
+                                <input type="text" id="cvc" formControlName="cvc"
+                                    class="block w-full rounded-md border-gray-300 px-3 py-2 placeholder-gray-400 shadow-sm focus:border-indigo-500 focus:outline-none focus:ring-indigo-500 sm:text-sm border"
+                                    placeholder="123">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <button type="submit" [disabled]="paymentForm.invalid || isProcessing()"
+                            class="flex w-full justify-center rounded-md border border-transparent bg-indigo-600 px-4 py-2 text-sm font-medium text-white shadow-sm hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 disabled:bg-indigo-400 disabled:cursor-not-allowed">
+                            @if(isProcessing()) {
+                            Processing...
+                            } @else {
+                            Pay {{ cartService.total() | currency }}
+                            }
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

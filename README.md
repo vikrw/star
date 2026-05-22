@@ -1,59 +1,55 @@
-# Star
+# Star - Nx Monorepo Workspace
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.2.0.
+This project is an Angular application managed with [Nx](https://nx.dev).
 
-## Development server
+## Workspace Structure
 
-To start a local development server, run:
+- **`apps/ecom`**: The main Angular eCommerce application.
+- **`packages/ui`**: A shared Angular UI library containing reusable components (`Modal`, `Button`, etc.).
+
+## Development Server
+
+To start the local development server for the `ecom` app:
 
 ```bash
+nx serve ecom
+# or
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Navigate to `http://localhost:4200/`.
 
-## Code scaffolding
+## Generating Reusable Components
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+To create a new component inside the shared **UI Library** (`packages/ui`), use the following command:
 
 ```bash
-ng generate --help
+# Example: Generating a 'Button' component
+nx g @nx/angular:component packages/ui/src/lib/button/button --export
 ```
+
+-   **Path**: `packages/ui/src/lib/<name>/<name>` ensures it goes into the correct folder.
+-   **`--export`**: Automatically exports the component from `index.ts` so it can be used by apps.
+
+## Running Tests
+
+This workspace uses a hybrid testing approach for performance:
+
+-   **Apps (`ecom`)**: Uses **Karma/Jasmine** (Legacy Angular default).
+    ```bash
+    nx test ecom
+    ```
+-   **Libraries (`ui`)**: Uses **Vitest** (Modern, fast default for Nx).
+    ```bash
+    nx test ui
+    ```
 
 ## Building
 
-To build the project run:
+To build the project:
 
 ```bash
-ng build
+nx build ecom
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Artifacts will be stored in the `dist/` directory.

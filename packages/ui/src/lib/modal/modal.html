@@ -1,0 +1,57 @@
+<div class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-gray-900/85 backdrop-blur-sm transition-opacity duration-300"
+    [class.opacity-0]="!isOpen()" [class.pointer-events-none]="!isOpen()" [class.opacity-100]="isOpen()"
+    (click)="onBackdropClick($event)">
+
+    <!-- Modal Card -->
+    <div class="bg-white w-full max-w-sm rounded-2xl shadow-xl p-6 sm:p-8 transform transition-all duration-300 flex flex-col items-center text-center"
+        [class.translate-y-4]="!isOpen()" [class.scale-95]="!isOpen()" [class.translate-y-0]="isOpen()"
+        [class.scale-100]="isOpen()">
+
+        <!-- Icon Section -->
+        <div class="w-16 h-16 rounded-full flex items-center justify-center mb-6"
+            [class.bg-green-100]="variant() === 'success'" [class.text-green-600]="variant() === 'success'"
+            [class.bg-red-100]="variant() === 'error'" [class.text-red-600]="variant() === 'error'"
+            [class.bg-blue-100]="variant() === 'info'" [class.text-blue-600]="variant() === 'info'">
+
+            @if (variant() === 'success') {
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" class="w-8 h-8" stroke="currentColor"
+                stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            }
+
+            @if (variant() === 'error') {
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" class="w-8 h-8" stroke="currentColor"
+                stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+            }
+
+            @if (variant() === 'info') {
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" class="w-8 h-8" stroke="currentColor"
+                stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="16" x2="12" y2="12"></line>
+                <line x1="12" y1="8" x2="12.01" y2="8"></line>
+            </svg>
+            }
+        </div>
+
+        <!-- Content Section -->
+        <h2 class="text-xl font-bold text-gray-900 mb-3">{{ title() }}</h2>
+        <p class="text-gray-500 text-sm leading-relaxed mb-8 max-w-[30ch]">{{ description() }}</p>
+
+        <!-- Content slot for custom usage -->
+        <div class="w-full">
+            <ng-content></ng-content>
+        </div>
+
+        <!-- Actions -->
+        <button
+            class="w-full py-3 px-6 bg-gradient-to-br from-indigo-600 to-indigo-700 text-white rounded-xl font-semibold text-base shadow-lg shadow-indigo-500/30 hover:shadow-indigo-500/40 hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200"
+            (click)="primaryAction.emit()">
+            {{ primaryButtonText() }}
+        </button>
+    </div>
+</div>

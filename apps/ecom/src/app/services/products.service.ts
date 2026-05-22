@@ -1,11 +1,8 @@
 import { HttpClient, httpResource, HttpResponse } from '@angular/common/http';
 import { inject, Injectable } from '@angular/core';
 
-import { Product } from '../modals/product.modal';
-import { environment } from '../config';
+import { Product, Inventory, InventoryResponse, environment } from '@star/shared';
 import { map, Observable } from 'rxjs';
-import { Inventory } from '../modals/inventory.modal';
-import { InventoryResponse } from '../modals/inventory-response.modal';
 
 @Injectable({
   providedIn: 'root'

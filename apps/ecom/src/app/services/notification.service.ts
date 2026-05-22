@@ -1,5 +1,5 @@
 import { Injectable, signal } from '@angular/core';
-import { Notify } from '../modals/notification.modal';
+import { Notify } from '@star/shared';
 
 @Injectable({
   providedIn: 'root'

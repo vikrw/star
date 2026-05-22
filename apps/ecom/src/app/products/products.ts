@@ -3,7 +3,7 @@ import { Component, inject, OnInit, computed } from '@angular/core';
 import { Products as ProductService } from '../services/products.service';    
 import { CommonModule } from '@angular/common';
 
-import { Product } from '../modals/product.modal';
+import { Product } from '@star/shared';
 import { CartService } from '../services/cart-service';
 import { NotificationService } from '../services/notification.service';
 import { SearchService } from '../services/search.service';

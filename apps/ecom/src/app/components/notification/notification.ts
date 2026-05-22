@@ -1,7 +1,7 @@
 import { Component, inject } from '@angular/core';
 
 import { NotificationService } from '../../services/notification.service';
-import { Notify } from '../../modals/notification.modal';
+import { Notify } from '@star/shared';
 
 @Component({
   selector: 'app-notification',

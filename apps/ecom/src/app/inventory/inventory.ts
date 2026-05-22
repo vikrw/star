@@ -4,7 +4,7 @@ import { AgGridAngular } from 'ag-grid-angular';
 import { ColDef } from 'ag-grid-community';
 
 import { Products } from '../services/products.service';
-import { Inventory as InventoryItem } from '../modals/inventory.modal';
+import { Inventory as InventoryItem } from '@star/shared';
 import { registerAgGridModules } from '../core/ag-grid.registry';
 
 // Register once when this file is loaded (Lazy Loaded Chunk)

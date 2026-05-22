@@ -1,4 +1,4 @@
-import { Inventory } from "./inventory.modal";
+import { Inventory } from './inventory.model';
 
 export interface InventoryResponse<T> {
   data: Inventory[];

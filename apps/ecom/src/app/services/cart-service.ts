@@ -1,7 +1,7 @@
 import { Injectable, signal, computed, PLATFORM_ID, Inject, effect } from '@angular/core';
 import { isPlatformBrowser } from '@angular/common';
 
-import { CartItem } from '../modals/cart-item.modal';
+import { CartItem } from '@star/shared';
 
 @Injectable({
   providedIn: 'root'

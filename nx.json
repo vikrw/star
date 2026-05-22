@@ -26,6 +26,10 @@
     },
     "extract-i18n": {
       "cache": true
+    },
+    "@nx/vitest:test": {
+      "cache": true,
+      "inputs": ["default", "^production"]
     }
   },
   "defaultBase": "main",
@@ -52,7 +56,22 @@
       "options": {
         "targetName": "test"
       },
-      "exclude": ["apps/api-e2e/**/*"]
+      "exclude": [
+        "apps/api-e2e/**/*",
+        "ai-backend-e2e/**/*",
+        "apps/ai-backend-e2e/**/*",
+        "apps/ai-backend-e2e/**/*"
+      ]
     }
-  ]
+  ],
+  "generators": {
+    "@nx/angular:library": {
+      "linter": "eslint",
+      "unitTestRunner": "vitest"
+    },
+    "@nx/angular:component": {
+      "style": "css"
+    }
+  },
+  "analytics": false
 }

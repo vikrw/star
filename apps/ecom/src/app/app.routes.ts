@@ -21,5 +21,13 @@ export const routes: Routes = [
     {
         path: 'cart',
         loadComponent: () => import('./cart/cart').then(m => m.Cart)
+    },
+    {
+        path: 'checkout',
+        loadComponent: () => import('./checkout/checkout').then(m => m.Checkout)
+    },
+    {
+        path: 'payment',
+        loadComponent: () => import('./payment/payment').then(m => m.Payment)
     }
 ];
